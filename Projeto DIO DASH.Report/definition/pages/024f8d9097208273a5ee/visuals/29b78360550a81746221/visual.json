@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "29b78360550a81746221",
+  "position": {
+    "x": 108.6284289276808,
+    "y": 166.98254364089786,
+    "z": 6000,
+    "height": 68.229426433915208,
+    "width": 1149.1271820448878,
+    "tabOrder": 6000
+  },
+  "visualGroup": {
+    "displayName": "Cartões",
+    "groupMode": "ScaleMode"
+  }
+}
