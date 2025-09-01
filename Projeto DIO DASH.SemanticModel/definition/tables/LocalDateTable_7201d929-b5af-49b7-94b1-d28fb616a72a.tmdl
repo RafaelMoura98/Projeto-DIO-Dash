@@ -6,7 +6,6 @@ table LocalDateTable_7201d929-b5af-49b7-94b1-d28fb616a72a
 	column Date
 		dataType: dateTime
 		isHidden
-		formatString: General Date
 		lineageTag: d03ef5b4-e7fe-4d14-abd1-87c94550e972
 		dataCategory: PaddedDateTableDates
 		summarizeBy: none
@@ -18,7 +17,6 @@ table LocalDateTable_7201d929-b5af-49b7-94b1-d28fb616a72a
 	column Ano = YEAR([Date])
 		dataType: int64
 		isHidden
-		formatString: 0
 		lineageTag: 7aeb371c-b932-4a01-abd6-9a94fe584b4b
 		dataCategory: Years
 		summarizeBy: none
@@ -30,7 +28,6 @@ table LocalDateTable_7201d929-b5af-49b7-94b1-d28fb616a72a
 	column MonthNo = MONTH([Date])
 		dataType: int64
 		isHidden
-		formatString: 0
 		lineageTag: 4a3ac3cb-d2db-4f10-aa2e-fe94e8e98d6b
 		dataCategory: MonthOfYear
 		summarizeBy: none
@@ -54,7 +51,6 @@ table LocalDateTable_7201d929-b5af-49b7-94b1-d28fb616a72a
 	column QuarterNo = INT(([MonthNo] + 2) / 3)
 		dataType: int64
 		isHidden
-		formatString: 0
 		lineageTag: 885280ef-9a7f-4340-bb29-f264e0f5bbfb
 		dataCategory: QuarterOfYear
 		summarizeBy: none
@@ -78,7 +74,6 @@ table LocalDateTable_7201d929-b5af-49b7-94b1-d28fb616a72a
 	column Dia = DAY([Date])
 		dataType: int64
 		isHidden
-		formatString: 0
 		lineageTag: f89a1194-0b5f-4538-b754-826d41d81896
 		dataCategory: DayOfMonth
 		summarizeBy: none

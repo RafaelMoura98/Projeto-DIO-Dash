@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "38b38c32eac47ba86573",
+  "position": {
+    "x": 108.13590449954086,
+    "y": 458.40220385674928,
+    "z": 15000,
+    "height": 240.05448905663653,
+    "width": 381.69086715400249,
+    "tabOrder": 14000
+  },
+  "visualGroup": {
+    "displayName": "Sales Segmento",
+    "groupMode": "ScaleMode"
+  }
+}

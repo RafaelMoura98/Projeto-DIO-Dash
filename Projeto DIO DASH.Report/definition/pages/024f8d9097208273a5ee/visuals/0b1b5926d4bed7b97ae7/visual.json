@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "0b1b5926d4bed7b97ae7",
+  "position": {
+    "x": 697.44881889763781,
+    "y": 97.763779527559052,
+    "z": 13000,
+    "height": 52.409448818897637,
+    "width": 560.37795275590543,
+    "tabOrder": 16000
+  },
+  "visualGroup": {
+    "displayName": "Filtro por Data",
+    "groupMode": "ScaleMode"
+  }
+}

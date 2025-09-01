@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "caa85adea1ba20bb0686",
+  "position": {
+    "x": 885.9212598425197,
+    "y": 458.40220385674928,
+    "z": 14000,
+    "height": 240.05448905663653,
+    "width": 374.09710563039124,
+    "tabOrder": 15000
+  },
+  "visualGroup": {
+    "displayName": "Sales por País",
+    "groupMode": "ScaleMode"
+  }
+}
